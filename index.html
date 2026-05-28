@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Multilayer Maps</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        .container {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border: 1px solid #e1e4e8;
+        }
+        h1 {
+            color: #1a237e;
+            border-bottom: 2px solid #2979ff;
+            padding-bottom: 10px;
+            margin-top: 0;
+            font-size: 2rem;
+        }
+        h2 {
+            color: #1a237e;
+            margin-top: 30px;
+            border-bottom: 1px solid #eaecef;
+            padding-bottom: 5px;
+            font-size: 1.4rem;
+        }
+        h3 {
+            color: #2979ff;
+            font-size: 1.1rem;
+            margin-top: 20px;
+        }
+        p, li {
+            font-size: 1rem;
+            color: #4f5d75;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        .meta-info {
+            background-color: #f1f8ff;
+            border-left: 4px solid #2979ff;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 0 4px 4px 0;
+        }
+        .meta-info p {
+            margin: 5px 0;
+            font-weight: 500;
+            color: #0366d6;
+        }
+        .lang-switch {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 30px;
+            background: #f1f1f1;
+            padding: 10px;
+            border-radius: 6px;
+            justify-content: center;
+        }
+        .lang-switch a {
+            text-decoration: none;
+            color: #2979ff;
+            font-weight: bold;
+            padding: 5px 10px;
+            border-radius: 4px;
+            transition: background 0.2s;
+        }
+        .lang-switch a:hover {
+            background: #e1f5fe;
+        }
+        hr {
+            border: 0;
+            height: 1px;
+            background: #eaecef;
+            margin: 40px 0;
+        }
+        .highlight {
+            background-color: #fff9db;
+            padding: 2px 5px;
+            border-radius: 3px;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="lang-switch">
+            <a href="#english">English Version</a>
+            <a href="#italian">Versione Italiana</a>
+        </div>
+
+        <!-- ================= ENGLISH VERSION ================= -->
+        <section id="english">
+            <h1>Privacy Policy of Multilayer Maps</h1>
+            <div class="meta-info">
+                <p><strong>Effective Date:</strong> May 28, 2026</p>
+                <p><strong>Owner and Data Controller:</strong> Matteo Sisti</p>
+                <p><strong>Contact Email:</strong> multilayermaps.support@gmail.com</p>
+            </div>
+
+            <p>This Privacy Policy governs the use of the mobile application <strong>Multilayer Maps</strong> (referred to as "the Application" or "App"). The Application is designed to manage custom offline map layers, display GPS location, and allow cloud backup of maps and tracks.</p>
+
+            <h2>1. Types of Data Collected</h2>
+            
+            <h3>GPS Location Data</h3>
+            <p>The Application requires access to your device's fine and coarse location services (GPS and network-based) to functionalize its core features.
+            <ul>
+                <li><span class="highlight">Use Case:</span> To display your real-time position on your custom map layers, orient the map view, and record GPX tracks of your journeys.</li>
+                <li><span class="highlight">Retention & Sharing:</span> This data is processed **locally on your device** in real-time. We **never** upload, transmit, share, or store your GPS location data on remote servers or with third parties. Your tracks are saved in your local SQLite database/filesystem.</li>
+            </ul>
+            </p>
+
+            <h3>Google Drive Access (Cloud Storage)</h3>
+            <p>The Application provides an optional backup and synchronization feature utilizing your personal Google Drive storage.
+            <ul>
+                <li><span class="highlight">Use Case:</span> To store and sync your maps, georeferencing calibration profiles, and recorded GPX tracks.</li>
+                <li><span class="highlight">Permissions & Tokens:</span> The App connects directly to Google Drive via the official Google Sign-In and Google Drive API. Authentication tokens and configurations are stored securely on your local device. The App only accesses the files and folders it creates specifically for backup purposes (Application Data folder or designated backup folder).</li>
+                <li><span class="highlight">No Remote Storage by Us:</span> We do not own, access, or operate any intermediary servers. All communications and transfers happen directly between your device and Google's official servers. The Developer has zero access to your Google account or your cloud files.</li>
+            </ul>
+            </p>
+
+            <h3>Non-Personal Usage Data</h3>
+            <p>The Application does not include any third-party analytics trackers, SDKs, or advertising libraries that harvest personal identity or usage profiles. No cookies or device fingerprinting methods are employed.</p>
+
+            <h2>2. Purpose and Legal Basis of Processing</h2>
+            <p>The processing of Location Data is necessary for the **performance of the service** you request (displaying your location on custom layers and recording tracks). The integration with Google Drive is initiated **exclusively upon your direct request** when you decide to set up a cloud backup.</p>
+
+            <h2>3. Security Measures</h2>
+            <p>We are committed to securing your data. Since all sensitive data (location coordinates, tracks, map images, Google authentication tokens) is stored locally on your device or in your personal Google Drive account, the security relies on the standard encryption features of your mobile operating system and your Google Account security controls. We highly recommend using a secure screen lock on your device.</p>
+
+            <h2>4. Third-Party Services</h2>
+            <p>The Application utilizes the following third-party platform services which operate under their own privacy policies:
+            <ul>
+                <li><strong>Google Play Services / Google Maps API:</strong> Used for rendering the reference map canvas. (<a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a>)</li>
+                <li><strong>Google Drive API:</strong> Used to offer optional cloud storage sync.</li>
+            </ul>
+            </p>
+
+            <h2>5. Children's Privacy</h2>
+            <p>The Application does not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children, as we do not collect any personal data whatsoever.</p>
+
+            <h2>6. Your Rights</h2>
+            <p>Under applicable regulations (such as the GDPR), you have complete control over your data:
+            <ul>
+                <li>You can deny or revoke the GPS Location permission at any time via your system settings.</li>
+                <li>You can disconnect the Google Drive sync within the App or revoke the App's permissions in your Google Account security dashboard.</li>
+                <li>You can delete all your stored maps and tracks inside the App, which will instantly delete them from your local device storage.</li>
+            </ul>
+            </p>
+
+            <h2>7. Changes to This Privacy Policy</h2>
+            <p>We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the effective date.</p>
+        </section>
+
+        <hr>
+
+        <!-- ================= ITALIAN VERSION ================= -->
+        <section id="italian">
+            <h1>Informativa sulla Privacy di Multilayer Maps</h1>
+            <div class="meta-info">
+                <p><strong>Data di decorrenza:</strong> 28 Maggio 2026</p>
+                <p><strong>Titolare del Trattamento:</strong> Matteo Sisti</p>
+                <p><strong>Email di contatto:</strong> multilayermaps.support@gmail.com</p>
+            </div>
+
+            <p>Questa Informativa sulla Privacy disciplina l'uso dell'applicazione mobile <strong>Multilayer Maps</strong> (denominata "l'Applicazione" o "App"). L'Applicazione è progettata per gestire livelli di mappa offline personalizzati, visualizzare la posizione GPS e consentire il backup in cloud di mappe e tracciati.</p>
+
+            <h2>1. Tipologie di Dati Raccolti</h2>
+            
+            <h3>Dati di Posizione GPS</h3>
+            <p>L'Applicazione richiede l'accesso ai servizi di localizzazione (GPS e basati sulla rete) del dispositivo per abilitare le sue funzioni fondamentali.
+            <ul>
+                <li><span class="highlight">Scopo d'uso:</span> Mostrare la tua posizione in tempo reale sopra i tuoi livelli di mappa personalizzati, orientare la visualizzazione e registrare le tracce in formato GPX.</li>
+                <li><span class="highlight">Conservazione e condivisione:</span> Questi dati sono elaborati **esclusivamente a livello locale sul tuo dispositivo** in tempo reale. Non carichiamo, trasmettiamo, condividiamo o memorizziamo **mai** i dati della tua posizione GPS su server esterni o con terze parti. Le tue tracce sono salvate nel database/filesystem locale dell'app.</li>
+            </ul>
+            </p>
+
+            <h3>Accesso a Google Drive (Archiviazione Cloud)</h3>
+            <p>L'Applicazione offre una funzione opzionale di backup e sincronizzazione che utilizza il tuo spazio di archivazione personale di Google Drive.
+            <ul>
+                <li><span class="highlight">Scopo d'uso:</span> Archiviare e sincronizzare in modo sicuro le tue mappe, i profili di calibrazione georeferenziati e le tracce GPX registrate.</li>
+                <li><span class="highlight">Permessi e Token:</span> L'App si connette direttamente a Google Drive tramite le API ufficiali di Google. I token di autenticazione e le configurazioni sono memorizzati in modo sicuro solo sul tuo dispositivo locale. L'App accede solo ai file e alle cartelle che crea specificamente per le finalità di backup.</li>
+                <li><span class="highlight">Nessuna archiviazione intermedia:</span> Non gestiamo alcun server intermediario. Tutte le comunicazioni avvengono direttamente tra il tuo dispositivo e i server ufficiali di Google. Il Titolare/Sviluppatore non ha alcun modo di accedere al tuo account Google o ai tuoi file.</li>
+            </ul>
+            </p>
+
+            <h3>Dati di Utilizzo Non Personali</h3>
+            <p>L'Applicazione non include tracker analitici di terze parti, SDK pubblicitari o librerie che raccolgono profili o dati personali sull'uso. Non vengono utilizzati cookie o impronte digitali del dispositivo (device fingerprinting).</p>
+
+            <h2>2. Finalità e Base Giuridica del Trattamento</h2>
+            <p>Il trattamento dei Dati di Posizione è necessario per l'**esecuzione del servizio** richiesto (mostrare la posizione sulle mappe e registrare le tracce). L'integrazione con Google Drive viene avviata **esclusivamente su tua esplicita richiesta** e azione diretta.</p>
+
+            <h2>3. Misure di Sicurezza</h2>
+            <p>Ci impegniamo a garantire la sicurezza dei tuoi dati. Poiché tutti i dati sensibili (coordinate, tracce, immagini di calibrazione, token di accesso) sono memorizzati localmente o sul tuo account Google Drive personale, la sicurezza dipende dalle misure di protezione del tuo sistema operativo mobile e dalle impostazioni di sicurezza del tuo account Google. Ti consigliamo di bloccare sempre il tuo dispositivo con un metodo sicuro (PIN, password, biometria).</p>
+
+            <h2>4. Servizi di Terze Parti</h2>
+            <p>L'Applicazione utilizza i seguenti servizi di terze parti che operano secondo le proprie informative sulla privacy:
+            <ul>
+                <li><strong>Google Play Services / API di Google Maps:</strong> Utilizzato per il rendering della mappa base di riferimento. (<a href="https://policies.google.com/privacy" target="_blank">Norme sulla privacy di Google</a>)</li>
+                <li><strong>Google Drive API:</strong> Utilizzato per la sincronizzazione cloud opzionale.</li>
+            </ul>
+            </p>
+
+            <h2>5. Privacy dei Minori</h2>
+            <p>L'Applicazione non si rivolge a minori di 13 anni. Non raccogliamo consapevolmente informazioni di identificazione personale da minori, in quanto non raccogliamo alcun dato personale in generale.</p>
+
+            <h2>6. I Tuoi Diritti</h2>
+            <p>Ai sensi del Regolamento Generale sulla Protezione dei Dati (GDPR), hai il controllo completo sui tuoi dati:
+            <ul>
+                <li>Puoi negare o revocare il permesso di localizzazione GPS in qualsiasi momento tramite le impostazioni di sistema del dispositivo.</li>
+                <li>Puoi disconnettere la sincronizzazione con Google Drive all'interno dell'App o revocare le autorizzazioni concesse all'App tramite la dashboard di sicurezza del tuo Account Google.</li>
+                <li>Puoi eliminare tutte le mappe e le tracce memorizzate nell'App, eliminandole istantaneamente dal tuo dispositivo.</li>
+            </ul>
+            </p>
+
+            <h2>7. Modifiche alla presente Informativa</h2>
+            <p>Potremmo aggiornare la nostra Informativa sulla privacy di tanto in tanto. Ti informeremo di eventuali modifiche pubblicando la nuova Informativa in questa pagina e aggiornando la data di decorrenza in alto.</p>
+        </section>
+    </div>
+</body>
+</html>
